@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 294" width="960" height="294" role="img" aria-labelledby="title description">
+  <title id="title">Adi Shree Rastogi · Data Engineering</title>
+  <desc id="description">Navy and mint banner with an illustrated sequence of data validation and reconciliation checks. The words Build, Validate and Reconcile are revealed once.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#081527"/><stop offset="1" stop-color="#123344"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="26" height="26">
+      <path d="M0 26V0H26" fill="none" stroke="#a3d8e0" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="typing"><rect class="type-reveal" x="0" y="0" width="370" height="32" rx="1"/></clipPath>
+  </defs>
+  <style>
+    .type-reveal{transform-origin:0 0}
+    @media (prefers-reduced-motion:no-preference){
+      .type-reveal{animation:reveal 2.6s steps(28,end) both}
+      @keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="292" rx="24" fill="url(#navy)" stroke="#315b6c" stroke-width="2"/>
+  <rect x="609" y="26" width="326" height="242" rx="18" fill="url(#grid)"/>
+  <path d="M55 48h40" stroke="#81edcf" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="55" y="85" font-size="19" letter-spacing="3.8" font-weight="700" fill="#9ef5df">DATA ENGINEERING</text>
+    <text x="52" y="153" font-size="57" font-weight="750" letter-spacing="-2.1" fill="#f1fbff">Adi Shree Rastogi</text>
+    <text x="55" y="194" font-size="22" fill="#cadeeb">Python · SQL · Google Cloud · AWS</text>
+    <g transform="translate(55 226)" clip-path="url(#typing)">
+      <text x="0" y="22" font-family="ui-monospace, Consolas, monospace" font-size="21" font-weight="600" fill="#9ef5df">Build. Validate. Reconcile.</text>
+    </g>
+  </g>
+  <g fill="none" stroke-width="2">
+    <path d="M662 91h51l42 52h57m-150 60h51l42-60" stroke="#6592a2"/>
+    <path d="M654 143h65m129 0h55" stroke="#69c9b9" stroke-dasharray="4 5"/>
+    <circle cx="654" cy="91" r="7" fill="#102c3d" stroke="#81edcf"/>
+    <circle cx="654" cy="143" r="7" fill="#102c3d" stroke="#81edcf"/>
+    <circle cx="654" cy="203" r="7" fill="#102c3d" stroke="#81edcf"/>
+    <rect x="792" y="112" width="63" height="63" rx="13" fill="#0d2534" stroke="#81edcf"/>
+    <path d="m811 144 8 8 16-19" stroke="#b2fae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="893" y="125" width="23" height="36" rx="5" stroke="#81edcf"/>
+    <path d="M897 136h15m-15 7h15m-15 7h15" stroke="#81edcf"/>
+  </g>
+</svg>
